@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio website of Lindiwe Kapi, Showcase skills, Education, Projects and Contacts">
+    <meta name="keywords" content="HTML, CSS, Javascript,Python, Django,Git/Github Kali linx,Frontend Developer, Fullstack.">
+    <meta name="author" contennt="Lindiwe Kapi"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Portfolio of Lindiwe Kapi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet"  href="style.css">
+</head>
+<body>
+    <!--header!-->
+    <header>
+        <div class="contact-info">
+            <span><i class="fas fa-map-marker-alt"></i>North End, P.E</span>
+            <span><i class="fas fa-envelope"></i>kapilindiwe@domain.co.za</span>
+            <span><i class="fas fa-phone"></i>067 355 3797</span>
+        </div>
+        <div class="social-icons">
+            <a href="https://github.com/MISS-LEEOLA"><i class="fab fa-github"></i></a>
+            <a href="https://www.facebook.com/lindiwekapi/"><i class="fab fa-facebook"></i></a>
+        </div>
+    </header>
+    <!--nav!-->
+    <nav>
+        <div>
+            <img src="2026.jpeg" alt="Logo">
+        </div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fas fa-home"></i>Home</a></li>
+                <li><a href="#about"><i class="fas fa-info"></i>About</a></li>
+                <li><a href="#skills"><i class="fas fa-cog"></i>Skills</a></li>
+                <li><a href="#contacts"><i class="fas fa-envelope"></i>Contacts</a></li>
+            </ul>
+        </div>
+        <div class="search">
+            <i class="fas fa-magnifying-glass"></i>
+        </div>
+    </nav>
+    <!--main!-->
+    <main>
+        <!--hero-->
+        <section id="hero">
+            <div class="hero-content">
+                <h2>Welcome to my Portfolio website!</h2>
+                <p>Click below to download my portfolio</p>
+                <a href="LindiweKapiCV.pdf">CV of Lindiwe Kapi</a>
+            </div>
+        </section>
+        <section id="about">
+            <!--Introduction Section-->
+            <div class="about-content">
+                <h2>About Me</h2>
+                <p>
+                    My name is Lindiwe Kapi, and I am a passionate and dedicated 
+                    FullStack software developer with a strong interest in web development 
+                    and cybersecurity. I have a solid foundation in programming 
+                    languages such as Python, HTML, CSS, and JavaScript, and I 
+                    am always eager to learn new technologies and improve my 
+                    skills. I am currently pursuing a degree in Computer Science, 
+                    where I have gained valuable experience working on various 
+                    projects that have honed my problem-solving abilities and 
+                    teamwork skills. My goal is to contribute to innovative projects 
+                    that make a positive impact on users' lives while continuously 
+                    growing as a developer.
+                </p>
+            </div>
+            <!--Video Section-->
+            <div class="about-video">
+                <video controls width="500px">
+                    <source src="LindiweVid.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </section>
+        <section id="skills">
+            <h2>Technical Skills</h2>
+            <!--Skills Table-->
+            <div class="skills-table">
+                <table>
+                    <!--Table Header-->
+                    <thead>
+                        <tr>
+                            <th>CATEGORY</th>
+                            <th>SKILLS</th>
+                        </tr>
+                    </thead>
+                    <!--Table Data-->
+                    <tbody>
+                        <tr>
+                            <td>Front-End Development</td>
+                            <td>HTML 5, CSS 3, JavaScript</td>
+                        </tr>
+                        <!--Greyed Row for patterns-->
+                        <tr class="grey">
+                            <td>Back-End & Programming</td>
+                            <td>Python</td>
+                        </tr>
+                        <tr>
+                            <td>Frameworks</td>
+                            <td>Flask, Django</td>
+                        </tr>
+                        <tr class="grey">
+                            <td>Database Management Systems</td>
+                            <td>SQL, Relational Database Concepts</td>
+                        </tr>
+                        <tr>
+                            <td>Operating Systems</td>
+                            <td>Linux (Kali Linux)</td>
+                        </tr>
+                        <tr class="grey">
+                            <td>Development Tools</td>
+                            <td>Git, GitHub, VS Code</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        <section id="contacts">
+            <!--Contact Details-->
+            <section id="contact-details">
+                <h3>Contact</h3>
+                <a href="mailto:"><i class="fas fa-envelope"></i></a>
+                <br>
+                <a href=""><i class="fab fa-github"></i>Github</a>
+                <br>
+                <a href=""><i class="fab fa-facebook"></i>facebook</a>
+                <br>
+                <a href="tel:"><i class="fas fa-phone"></i>+267 355 3797</a>
+                <p><i class=""></i>, Gqebehra, South Africa</p>
+            </section>
+            <!--Contact Form-->
+            <form id="contact-form">
+                <input type="text" name="fullname" placeholder="Full Name" required>
+                <br>
+                <input type="tel" name="phone" placeholder="Phone Number" required>
+                <br>
+                <input type="email" name="email" placeholder="Email Address" required>
+                <br>
+                <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+                <br>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; LindiweKapi </p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,47 @@
+body{
+    font-family: arial, sans-serif;
+    margin:0px;
+    padding:0px;
+}
+/* Header */
+header{
+    display:flex;
+    text-align: center;
+    justify-content: space-between;
+    padding:5px;
+}
+/* Nav */
+nav{
+    background-color: darkolivegreen;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+}
+nav img{
+    height: 70px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+/* Hero */
+#hero{
+    background-image: url(poorlove-photography-1166895_1920.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    height: 80vh;
+    text-align: center;
+}
+.hero-content{
+    position: relative;
+    top: 20%;
+}
+footer{
+    padding: 0,7%;
+    text-align: center;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
